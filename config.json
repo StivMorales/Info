@@ -1,0 +1,12 @@
+{
+  "flete_usd": 5.50,
+  "entrega_esperada": 0.70,
+  "empaque_usd": 0,
+  "umbral_matriz": 81,
+  "ganancia_min_por_entregado_usd": 8,
+  "ganancia_ideal_por_entregado_usd": 10,
+  "stock_minimo": 100,
+  "max_candidatos_semana": 2,
+  "categorias_dropi": ["Salud", "Bienestar", "Belleza", "Hogar"],
+  "pais": "Ecuador"
+}
